@@ -1,0 +1,43 @@
+# 💬 Chat Şaka Sitesi — Kurulum Rehberi
+
+## Ne Lazım?
+- Node.js (https://nodejs.org → LTS indir)
+
+## Kurulum (tek seferlik)
+
+1. Bu klasörü bir yere çıkart (örn: C:\chat-prank)
+2. O klasörde sağ tık → "Terminal aç" veya CMD aç
+3. Şu komutu yaz:
+
+   npm install
+
+4. Sonra sunucuyu başlat:
+
+   node server.js
+
+5. Ekranda şunu göreceksin:
+   ✅ Sunucu çalışıyor!
+   🌐 Yerel:  http://localhost:3000
+   📡 Ağdan:  http://[BİLGİSAYARIN_IP]:3000
+
+## Kullanım
+
+### Aynı bilgisayardan test:
+- http://localhost:3000
+
+### Arkadaşın ağdan bağlanması için:
+- CMD'de "ipconfig" yaz → IPv4 adresini bul (örn: 192.168.1.45)
+- Arkadaşına: http://192.168.1.45:3000 linkini ver
+
+## Giriş Bilgileri
+
+| Kişi       | Kullanıcı adı | Şifre      |
+|------------|--------------|------------|
+| Sen (admin)| cihan        | cihan5621  |
+| Arkadaşın  | herhangi biri| herhangi   |
+
+## Özellikler
+✅ Gerçek zamanlı chat (WebSocket)
+✅ Sol panelde arkadaşının bilgileri (IP, tarayıcı, OS vb.)
+✅ "Şakayı Göster!" butonu — arkadaşının ekranına mesaj çıkar
+✅ Firebase yok, internet hesabı yok — tamamen local!
